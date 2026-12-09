@@ -7,8 +7,9 @@ import {logout} from '@app/utils/utils';
 const proxyApi = Array.isArray(PROXY) ? PROXY[0] : PROXY;
 
 const fixPrefix = prefix => {
-  prefix = prefix ?? proxyApi.prefix;
-  return isDev ? prefix : `${proxyApi.target}${prefix}`;
+  return prefix ?? proxyApi.prefix;
+  // prefix = prefix ?? proxyApi.prefix;
+  // return isDev ? prefix : `${proxyApi.target}${prefix}`;
 };
 
 const TIMEOUT_MS = 30000;
